@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.d527224a.css",
-    "main.js": "/portfolio/static/js/main.c64726c3.js",
-    "static/media/Puneet_Kumar_CV.pdf": "/portfolio/static/media/Puneet_Kumar_CV.246cc65cadedf6b7a7f4.pdf",
+    "main.css": "/portfolio/static/css/main.b709d6d9.css",
+    "main.js": "/portfolio/static/js/main.e5968439.js",
+    "static/media/Puneet_Kumar_Resume.pdf": "/portfolio/static/media/Puneet_Kumar_Resume.f759f1d250e9c917635e.pdf",
     "index.html": "/portfolio/index.html",
-    "main.d527224a.css.map": "/portfolio/static/css/main.d527224a.css.map",
-    "main.c64726c3.js.map": "/portfolio/static/js/main.c64726c3.js.map"
+    "main.b709d6d9.css.map": "/portfolio/static/css/main.b709d6d9.css.map",
+    "main.e5968439.js.map": "/portfolio/static/js/main.e5968439.js.map"
   },
   "entrypoints": [
-    "static/css/main.d527224a.css",
-    "static/js/main.c64726c3.js"
+    "static/css/main.b709d6d9.css",
+    "static/js/main.e5968439.js"
   ]
 }
